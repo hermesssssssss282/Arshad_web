@@ -1,0 +1,6 @@
+{
+  "name": "سامانه مرور و برنامه‌ریزی کنکور ارشد",
+  "description": "سیستم مرور فواصل زمانی لایتنر ۵ سطحی، فلش‌کارت‌های تخصصی واژگان پزشکی و بیوتکنولوژی، تایمر پومودورو، ردیاب عادت‌ها و دستیار هوشمند Gemini",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
